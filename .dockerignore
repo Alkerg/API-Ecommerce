@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/*.user
+**/.env
+**/.env.*
+.git/
+.gitignore
+.gitattributes
+.dockerignore
+Dockerfile
+session-state/
